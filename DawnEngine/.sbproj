@@ -1,0 +1,24 @@
+{
+  "Title": "Deus Ex: Mankind Divided",
+  "Type": "mount",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "dxmd",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": null,
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": [
+    "dxmd"
+  ],
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "ParentPackage": "facepunch.sandbox",
+    "StartupScene": "scenes/sandbox.scene"
+  }
+}
